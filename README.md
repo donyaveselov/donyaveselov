@@ -10,7 +10,6 @@ Fullstack developer: TypeScript/Vue on the front, Python/Django on the back. Bas
 
 - **[Kompi](https://kompy.app/en)**: finds a country and a visa route for relocation. Adaptive quiz, a ranking engine over 21 countries and about 140 visa routes, the PDF report comes from a Telegram bot. Vue 3, Django, aiogram, WeasyPrint.
 - **[Offgrid](https://github.com/donyaveselov/offgrid)**: a desktop app for running AI models locally, on Tether's QVAC SDK. Electron, React, TypeScript.
-- **[Verifikat](https://verifikat.ru)**: product authenticity check by QR code. A B2B platform: the backend, background code generation, a shared UI library for three frontends.
 
 #### Stack
 
